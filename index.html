@@ -1,0 +1,695 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head><script src="https://static.readdy.ai/static/e.js"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Copper Canyon Institute - Legal Education Excellence</title>
+    <script src="https://cdn.tailwindcss.com/3.4.16"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#B8860B',
+                        secondary: '#CD853F'
+                    },
+                    borderRadius: {
+                        'none': '0px',
+                        'sm': '4px',
+                        DEFAULT: '8px',
+                        'md': '12px',
+                        'lg': '16px',
+                        'xl': '20px',
+                        '2xl': '24px',
+                        '3xl': '32px',
+                        'full': '9999px',
+                        'button': '8px'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        :where([class^="ri-"])::before {
+            content: "\f3c2";
+        }
+    </style>
+</head>
+<body class="bg-white text-gray-900">
+    <header class="bg-black text-white sticky top-0 z-50">
+        <div class="container mx-auto px-4 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex items-center">
+                    <span class="font-['Pacifico'] text-2xl text-primary">logo</span>
+                </div>
+                
+                <nav class="hidden lg:flex items-center space-x-8">
+                    <a href="#" class="text-white hover:text-primary transition-colors">Home</a>
+                    <a href="#" class="text-white hover:text-primary transition-colors">Programs</a>
+                    <a href="#" class="text-white hover:text-primary transition-colors">Employer Partnership</a>
+                    <a href="#" class="text-white hover:text-primary transition-colors">Admissions</a>
+                    <a href="#" class="text-white hover:text-primary transition-colors">FAQ</a>
+                    <a href="#" class="text-white hover:text-primary transition-colors">Contact</a>
+                </nav>
+
+                <div class="flex items-center space-x-4">
+                    <button class="bg-primary text-black px-6 py-2 !rounded-button font-semibold hover:bg-yellow-600 transition-colors whitespace-nowrap">
+                        Get Started
+                    </button>
+                    <button class="lg:hidden text-white w-8 h-8 flex items-center justify-center" id="mobile-menu-btn">
+                        <i class="ri-menu-line text-xl"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div class="lg:hidden hidden" id="mobile-menu">
+                <nav class="py-4 space-y-2">
+                    <a href="#" class="block py-2 text-white hover:text-primary">Home</a>
+                    <a href="#" class="block py-2 text-white hover:text-primary">Programs</a>
+                    <a href="#" class="block py-2 text-white hover:text-primary">Employer Partnership</a>
+                    <a href="#" class="block py-2 text-white hover:text-primary">Admissions</a>
+                    <a href="#" class="block py-2 text-white hover:text-primary">FAQ</a>
+                    <a href="#" class="block py-2 text-white hover:text-primary">Contact</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <section class="relative min-h-screen flex items-center justify-center" style="background: linear-gradient(135deg, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0.6) 50%, rgba(0,0,0,0.4) 100%), url('https://readdy.ai/api/search-image?query=Professional%20legal%20education%20classroom%20with%20modern%20technology%2C%20law%20students%20studying%20with%20laptops%20and%20legal%20books%2C%20sophisticated%20dark%20academic%20environment%20with%20warm%20golden%20lighting%2C%20contemporary%20legal%20training%20facility%2C%20clean%20minimalist%20design%2C%20high-end%20educational%20setting&width=1920&height=1080&seq=hero001&orientation=landscape') center/cover;">
+        <div class="container mx-auto px-4 lg:px-8 w-full">
+            <div class="max-w-4xl mx-auto text-center text-white">
+                <h1 class="text-5xl lg:text-6xl font-bold mb-6 leading-tight">
+                    Bridging Legal Education with <span class="text-primary">Career Success</span>
+                </h1>
+                <p class="text-xl lg:text-2xl mb-8 text-gray-200 max-w-3xl mx-auto">
+                    Empowering future paralegals, intake specialists, mediators, and arbitrators with industry-leading training while connecting law firms with exceptional talent.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <button class="bg-primary text-black px-8 py-4 !rounded-button font-semibold text-lg hover:bg-yellow-600 transition-colors whitespace-nowrap">
+                        Explore Programs
+                    </button>
+                    <button class="border-2 border-secondary text-secondary px-8 py-4 !rounded-button font-semibold text-lg hover:bg-secondary hover:text-black transition-colors whitespace-nowrap">
+                        Partner With Us
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 lg:gap-16">
+                <div class="bg-white p-8 rounded-lg shadow-lg border-l-4 border-primary">
+                    <div class="w-12 h-12 flex items-center justify-center bg-primary rounded-lg mb-6">
+                        <i class="ri-graduation-cap-line text-2xl text-black"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4 text-black">For Future Legal Professionals</h3>
+                    <p class="text-gray-600 mb-6">
+                        Launch your legal career with confidence through our comprehensive training programs designed for real-world success.
+                    </p>
+                    <ul class="space-y-3 mb-6">
+                        <li class="flex items-center text-gray-700">
+                            <i class="ri-check-line text-primary mr-3"></i>
+                            95% job placement rate within 6 months
+                        </li>
+                        <li class="flex items-center text-gray-700">
+                            <i class="ri-check-line text-primary mr-3"></i>
+                            Average salary increase of $18,000 post-graduation
+                        </li>
+                        <li class="flex items-center text-gray-700">
+                            <i class="ri-check-line text-primary mr-3"></i>
+                            Direct connections to 200+ hiring partners
+                        </li>
+                        <li class="flex items-center text-gray-700">
+                            <i class="ri-check-line text-primary mr-3"></i>
+                            Lifetime career support and networking
+                        </li>
+                    </ul>
+                    <button class="bg-primary text-black px-6 py-3 !rounded-button font-semibold hover:bg-yellow-600 transition-colors whitespace-nowrap">
+                        Start Your Journey
+                    </button>
+                </div>
+
+                <div class="bg-black p-8 rounded-lg shadow-lg border-l-4 border-secondary text-white">
+                    <div class="w-12 h-12 flex items-center justify-center bg-secondary rounded-lg mb-6">
+                        <i class="ri-building-line text-2xl text-black"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">For Legal Organizations</h3>
+                    <p class="text-gray-300 mb-6">
+                        Access a pipeline of highly-trained legal professionals and collaborate on curriculum development to meet your specific needs.
+                    </p>
+                    <ul class="space-y-3 mb-6">
+                        <li class="flex items-center text-gray-300">
+                            <i class="ri-check-line text-secondary mr-3"></i>
+                            Customized training programs for your firm
+                        </li>
+                        <li class="flex items-center text-gray-300">
+                            <i class="ri-check-line text-secondary mr-3"></i>
+                            Priority access to top graduates
+                        </li>
+                        <li class="flex items-center text-gray-300">
+                            <i class="ri-check-line text-secondary mr-3"></i>
+                            Reduced hiring and training costs
+                        </li>
+                        <li class="flex items-center text-gray-300">
+                            <i class="ri-check-line text-secondary mr-3"></i>
+                            Ongoing partnership and support
+                        </li>
+                    </ul>
+                    <button class="border-2 border-secondary text-secondary px-6 py-3 !rounded-button font-semibold hover:bg-secondary hover:text-black transition-colors whitespace-nowrap">
+                        Explore Partnership
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4 text-black">Professional Training Programs</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Comprehensive certification programs designed to meet the evolving needs of the legal industry.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="bg-gray-50 p-6 rounded-lg hover:shadow-lg transition-shadow group">
+                    <div class="w-16 h-16 flex items-center justify-center bg-primary rounded-lg mb-6 group-hover:bg-yellow-600 transition-colors">
+                        <i class="ri-file-text-line text-2xl text-black"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-black">Paralegal Certification</h3>
+                    <p class="text-gray-600 mb-4">
+                        Comprehensive training in legal research, document preparation, and case management.
+                    </p>
+                    <div class="text-sm text-gray-500 mb-4">
+                        <span class="bg-primary text-black px-2 py-1 rounded">12 weeks</span>
+                    </div>
+                    <button class="text-primary font-semibold hover:text-yellow-600 transition-colors">
+                        Learn More →
+                    </button>
+                </div>
+
+                <div class="bg-gray-50 p-6 rounded-lg hover:shadow-lg transition-shadow group">
+                    <div class="w-16 h-16 flex items-center justify-center bg-secondary rounded-lg mb-6 group-hover:bg-orange-600 transition-colors">
+                        <i class="ri-customer-service-line text-2xl text-black"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-black">Intake Specialist</h3>
+                    <p class="text-gray-600 mb-4">
+                        Master client communication, case evaluation, and initial consultation processes.
+                    </p>
+                    <div class="text-sm text-gray-500 mb-4">
+                        <span class="bg-secondary text-black px-2 py-1 rounded">8 weeks</span>
+                    </div>
+                    <button class="text-secondary font-semibold hover:text-orange-600 transition-colors">
+                        Learn More →
+                    </button>
+                </div>
+
+                <div class="bg-gray-50 p-6 rounded-lg hover:shadow-lg transition-shadow group">
+                    <div class="w-16 h-16 flex items-center justify-center bg-primary rounded-lg mb-6 group-hover:bg-yellow-600 transition-colors">
+                        <i class="ri-scales-line text-2xl text-black"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-black">Mediation Training</h3>
+                    <p class="text-gray-600 mb-4">
+                        Develop skills in conflict resolution, negotiation, and alternative dispute resolution.
+                    </p>
+                    <div class="text-sm text-gray-500 mb-4">
+                        <span class="bg-primary text-black px-2 py-1 rounded">10 weeks</span>
+                    </div>
+                    <button class="text-primary font-semibold hover:text-yellow-600 transition-colors">
+                        Learn More →
+                    </button>
+                </div>
+
+                <div class="bg-gray-50 p-6 rounded-lg hover:shadow-lg transition-shadow group">
+                    <div class="w-16 h-16 flex items-center justify-center bg-secondary rounded-lg mb-6 group-hover:bg-orange-600 transition-colors">
+                        <i class="ri-hammer-line text-2xl text-black"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-black">Arbitration Certification</h3>
+                    <p class="text-gray-600 mb-4">
+                        Advanced training in arbitration procedures, evidence evaluation, and decision-making.
+                    </p>
+                    <div class="text-sm text-gray-500 mb-4">
+                        <span class="bg-secondary text-black px-2 py-1 rounded">14 weeks</span>
+                    </div>
+                    <button class="text-secondary font-semibold hover:text-orange-600 transition-colors">
+                        Learn More →
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 bg-black text-white">
+        <div class="container mx-auto px-4 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4">Success Stories</h2>
+                <p class="text-xl text-gray-300 max-w-3xl mx-auto">
+                    Hear from our graduates and employer partners about their transformative experiences.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8 mb-12">
+                <div class="bg-gray-900 p-8 rounded-lg">
+                    <div class="flex items-center mb-6">
+                        <img src="https://readdy.ai/api/search-image?query=Professional%20African%20American%20woman%20in%20business%20attire%20smiling%20confidently%20in%20modern%20office%20environment%2C%20legal%20professional%20headshot%2C%20clean%20corporate%20background&width=80&height=80&seq=testimonial001&orientation=squarish" alt="Graduate" class="w-16 h-16 rounded-full object-cover mr-4">
+                        <div>
+                            <h4 class="font-bold text-lg">Sarah Mitchell</h4>
+                            <p class="text-gray-400">Paralegal at Morrison & Associates</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-300 italic mb-4">
+                        "The Copper Canyon Institute program transformed my career. Within three months of graduation, I landed my dream job at a prestigious law firm with a 40% salary increase."
+                    </p>
+                    <div class="flex text-primary">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                    </div>
+                </div>
+
+                <div class="bg-gray-900 p-8 rounded-lg">
+                    <div class="flex items-center mb-6">
+                        <img src="https://readdy.ai/api/search-image?query=Professional%20Caucasian%20male%20attorney%20in%20suit%20and%20tie%20smiling%20in%20law%20office%20with%20law%20books%20background%2C%20corporate%20headshot%2C%20confident%20legal%20professional&width=80&height=80&seq=testimonial002&orientation=squarish" alt="Partner" class="w-16 h-16 rounded-full object-cover mr-4">
+                        <div>
+                            <h4 class="font-bold text-lg">David Chen</h4>
+                            <p class="text-gray-400">Managing Partner, Chen & Partners LLP</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-300 italic mb-4">
+                        "Copper Canyon graduates come to us exceptionally well-prepared. Their training quality has significantly reduced our onboarding time and improved our operational efficiency."
+                    </p>
+                    <div class="flex text-primary">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-gray-900 p-8 rounded-lg">
+                    <div class="flex items-center mb-6">
+                        <img src="https://readdy.ai/api/search-image?query=Professional%20Hispanic%20woman%20mediator%20in%20business%20suit%20smiling%20warmly%20in%20mediation%20room%2C%20alternative%20dispute%20resolution%20professional%2C%20confident%20and%20approachable&width=80&height=80&seq=testimonial003&orientation=squarish" alt="Graduate" class="w-16 h-16 rounded-full object-cover mr-4">
+                        <div>
+                            <h4 class="font-bold text-lg">Maria Rodriguez</h4>
+                            <p class="text-gray-400">Certified Mediator, Southwest Mediation Center</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-300 italic mb-4">
+                        "The mediation program gave me the skills and confidence to start my own practice. I'm now helping families resolve conflicts and building a thriving business."
+                    </p>
+                    <div class="flex text-primary">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                    </div>
+                </div>
+
+                <div class="bg-gray-900 p-8 rounded-lg">
+                    <div class="flex items-center mb-6">
+                        <img src="https://readdy.ai/api/search-image?query=Professional%20Asian%20American%20corporate%20counsel%20in%20modern%20law%20firm%20office%2C%20senior%20legal%20executive%20in%20business%20attire%2C%20sophisticated%20corporate%20environment&width=80&height=80&seq=testimonial004&orientation=squarish" alt="Partner" class="w-16 h-16 rounded-full object-cover mr-4">
+                        <div>
+                            <h4 class="font-bold text-lg">Jennifer Park</h4>
+                            <p class="text-gray-400">General Counsel, TechCorp Industries</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-300 italic mb-4">
+                        "Our partnership with Copper Canyon has been invaluable. We've hired five graduates who have become integral members of our legal team."
+                    </p>
+                    <div class="flex text-primary">
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                        <i class="ri-star-fill"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4 text-black">Employer Partnership Opportunities</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Join leading law firms and corporations in shaping the future of legal education while accessing top talent.
+                </p>
+            </div>
+
+            <div class="grid lg:grid-cols-3 gap-8 mb-12">
+                <div class="text-center">
+                    <div class="w-20 h-20 flex items-center justify-center bg-primary rounded-full mx-auto mb-6">
+                        <i class="ri-team-line text-3xl text-black"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4 text-black">Curriculum Collaboration</h3>
+                    <p class="text-gray-600">
+                        Work directly with our faculty to develop specialized training modules that meet your organization's specific needs and standards.
+                    </p>
+                </div>
+
+                <div class="text-center">
+                    <div class="w-20 h-20 flex items-center justify-center bg-secondary rounded-full mx-auto mb-6">
+                        <i class="ri-user-search-line text-3xl text-black"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4 text-black">Priority Hiring Access</h3>
+                    <p class="text-gray-600">
+                        Get first access to our top graduates through exclusive hiring events, portfolio reviews, and direct recruitment opportunities.
+                    </p>
+                </div>
+
+                <div class="text-center">
+                    <div class="w-20 h-20 flex items-center justify-center bg-primary rounded-full mx-auto mb-6">
+                        <i class="ri-line-chart-line text-3xl text-black"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4 text-black">Cost-Effective Solutions</h3>
+                    <p class="text-gray-600">
+                        Reduce recruitment and training costs while ensuring new hires arrive with industry-ready skills and knowledge.
+                    </p>
+                </div>
+            </div>
+
+            <div class="bg-white p-8 rounded-lg shadow-lg max-w-4xl mx-auto">
+                <h3 class="text-2xl font-bold mb-6 text-center text-black">Partner Organizations</h3>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-8 items-center">
+                    <div class="text-center">
+                        <div class="w-12 h-12 flex items-center justify-center mx-auto mb-2">
+                            <i class="ri-building-line text-3xl text-gray-400"></i>
+                        </div>
+                        <span class="text-sm text-gray-600">Morrison & Associates</span>
+                    </div>
+                    <div class="text-center">
+                        <div class="w-12 h-12 flex items-center justify-center mx-auto mb-2">
+                            <i class="ri-bank-line text-3xl text-gray-400"></i>
+                        </div>
+                        <span class="text-sm text-gray-600">TechCorp Industries</span>
+                    </div>
+                    <div class="text-center">
+                        <div class="w-12 h-12 flex items-center justify-center mx-auto mb-2">
+                            <i class="ri-government-line text-3xl text-gray-400"></i>
+                        </div>
+                        <span class="text-sm text-gray-600">State Legal Services</span>
+                    </div>
+                    <div class="text-center">
+                        <div class="w-12 h-12 flex items-center justify-center mx-auto mb-2">
+                            <i class="ri-scales-3-line text-3xl text-gray-400"></i>
+                        </div>
+                        <span class="text-sm text-gray-600">Justice Partners LLP</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12">
+                <div>
+                    <h2 class="text-3xl font-bold mb-6 text-black">Ready to Start Your Legal Career?</h2>
+                    <p class="text-gray-600 mb-8">
+                        Join thousands of successful graduates who have launched their legal careers through our comprehensive training programs. Get started today with a free consultation.
+                    </p>
+                    
+                    <form class="space-y-6">
+                        <div class="grid md:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-sm font-semibold text-gray-700 mb-2">First Name</label>
+                                <input type="text" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent text-sm" placeholder="Enter your first name">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-semibold text-gray-700 mb-2">Last Name</label>
+                                <input type="text" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent text-sm" placeholder="Enter your last name">
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <label class="block text-sm font-semibold text-gray-700 mb-2">Email Address</label>
+                            <input type="email" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent text-sm" placeholder="Enter your email">
+                        </div>
+                        
+                        <div>
+                            <label class="block text-sm font-semibold text-gray-700 mb-2">Program Interest</label>
+                            <div class="relative">
+                                <button type="button" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent text-sm text-left bg-white pr-8" id="program-select">
+                                    Select a program
+                                </button>
+                                <div class="absolute right-3 top-1/2 transform -translate-y-1/2 w-4 h-4 flex items-center justify-center">
+                                    <i class="ri-arrow-down-s-line text-gray-400"></i>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <label class="block text-sm font-semibold text-gray-700 mb-2">Tell us about your career goals</label>
+                            <textarea class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent text-sm" rows="4" placeholder="Describe your career aspirations and how our program can help you achieve them"></textarea>
+                        </div>
+                        
+                        <button type="submit" class="w-full bg-primary text-black py-3 px-6 !rounded-button font-semibold hover:bg-yellow-600 transition-colors whitespace-nowrap">
+                            Request Information
+                        </button>
+                    </form>
+                </div>
+
+                <div class="bg-black p-8 rounded-lg text-white">
+                    <h2 class="text-3xl font-bold mb-6">Interested in Partnership?</h2>
+                    <p class="text-gray-300 mb-8">
+                        Connect with our team to explore how we can help you build a pipeline of exceptional legal talent while contributing to industry-leading education standards.
+                    </p>
+                    
+                    <form class="space-y-6">
+                        <div class="grid md:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-sm font-semibold text-gray-300 mb-2">Contact Name</label>
+                                <input type="text" class="w-full px-4 py-3 border border-gray-600 bg-gray-900 text-white rounded-lg focus:ring-2 focus:ring-secondary focus:border-transparent text-sm" placeholder="Your name">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-semibold text-gray-300 mb-2">Job Title</label>
+                                <input type="text" class="w-full px-4 py-3 border border-gray-600 bg-gray-900 text-white rounded-lg focus:ring-2 focus:ring-secondary focus:border-transparent text-sm" placeholder="Your title">
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <label class="block text-sm font-semibold text-gray-300 mb-2">Organization</label>
+                            <input type="text" class="w-full px-4 py-3 border border-gray-600 bg-gray-900 text-white rounded-lg focus:ring-2 focus:ring-secondary focus:border-transparent text-sm" placeholder="Company or firm name">
+                        </div>
+                        
+                        <div>
+                            <label class="block text-sm font-semibold text-gray-300 mb-2">Email Address</label>
+                            <input type="email" class="w-full px-4 py-3 border border-gray-600 bg-gray-900 text-white rounded-lg focus:ring-2 focus:ring-secondary focus:border-transparent text-sm" placeholder="Business email">
+                        </div>
+                        
+                        <div>
+                            <label class="block text-sm font-semibold text-gray-300 mb-2">Organization Size</label>
+                            <div class="relative">
+                                <button type="button" class="w-full px-4 py-3 border border-gray-600 bg-gray-900 text-white rounded-lg focus:ring-2 focus:ring-secondary focus:border-transparent text-sm text-left pr-8" id="size-select">
+                                    Select organization size
+                                </button>
+                                <div class="absolute right-3 top-1/2 transform -translate-y-1/2 w-4 h-4 flex items-center justify-center">
+                                    <i class="ri-arrow-down-s-line text-gray-400"></i>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <label class="block text-sm font-semibold text-gray-300 mb-2">Partnership Interest</label>
+                            <textarea class="w-full px-4 py-3 border border-gray-600 bg-gray-900 text-white rounded-lg focus:ring-2 focus:ring-secondary focus:border-transparent text-sm" rows="4" placeholder="Tell us about your hiring needs and partnership goals"></textarea>
+                        </div>
+                        
+                        <button type="submit" class="w-full border-2 border-secondary text-secondary py-3 px-6 !rounded-button font-semibold hover:bg-secondary hover:text-black transition-colors whitespace-nowrap">
+                            Schedule Consultation
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-black text-white py-16">
+        <div class="container mx-auto px-4 lg:px-8">
+            <div class="grid lg:grid-cols-4 gap-8 mb-12">
+                <div>
+                    <div class="flex items-center mb-6">
+                        <span class="font-['Pacifico'] text-2xl text-primary">logo</span>
+                    </div>
+                    <p class="text-gray-400 mb-6">
+                        Bridging the gap between legal education and career success through comprehensive training programs and industry partnerships.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 flex items-center justify-center bg-gray-800 rounded-lg hover:bg-primary hover:text-black transition-colors">
+                            <i class="ri-linkedin-fill"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 flex items-center justify-center bg-gray-800 rounded-lg hover:bg-primary hover:text-black transition-colors">
+                            <i class="ri-twitter-fill"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 flex items-center justify-center bg-gray-800 rounded-lg hover:bg-primary hover:text-black transition-colors">
+                            <i class="ri-facebook-fill"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="text-lg font-bold mb-6">Programs</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="text-gray-400 hover:text-primary transition-colors">Paralegal Certification</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-primary transition-colors">Intake Specialist</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-primary transition-colors">Mediation Training</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-primary transition-colors">Arbitration Certification</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-lg font-bold mb-6">Resources</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="text-gray-400 hover:text-primary transition-colors">Admissions</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-primary transition-colors">Career Services</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-primary transition-colors">FAQ</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-primary transition-colors">Student Portal</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-lg font-bold mb-6">Contact Info</h4>
+                    <div class="space-y-3">
+                        <div class="flex items-start">
+                            <div class="w-5 h-5 flex items-center justify-center mt-1 mr-3">
+                                <i class="ri-map-pin-line text-primary"></i>
+                            </div>
+                            <div class="text-gray-400">
+                                <p>123 Legal Education Blvd</p>
+                                <p>Phoenix, AZ 85001</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="w-5 h-5 flex items-center justify-center mr-3">
+                                <i class="ri-phone-line text-primary"></i>
+                            </div>
+                            <span class="text-gray-400">(555) 123-4567</span>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="w-5 h-5 flex items-center justify-center mr-3">
+                                <i class="ri-mail-line text-primary"></i>
+                            </div>
+                            <span class="text-gray-400">info@coppercanyon.edu</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-800 pt-8">
+                <div class="flex flex-col md:flex-row justify-between items-center">
+                    <p class="text-gray-400 text-sm mb-4 md:mb-0">
+                        © 2024 Copper Canyon Institute. All rights reserved.
+                    </p>
+                    <div class="flex space-x-6 text-sm">
+                        <a href="#" class="text-gray-400 hover:text-primary transition-colors">Privacy Policy</a>
+                        <a href="#" class="text-gray-400 hover:text-primary transition-colors">Terms of Service</a>
+                        <a href="#" class="text-gray-400 hover:text-primary transition-colors">Accessibility</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script id="mobile-menu-script">
+        document.addEventListener('DOMContentLoaded', function() {
+            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+
+            mobileMenuBtn.addEventListener('click', function() {
+                mobileMenu.classList.toggle('hidden');
+            });
+        });
+    </script>
+
+    <script id="form-interactions-script">
+        document.addEventListener('DOMContentLoaded', function() {
+            const programSelect = document.getElementById('program-select');
+            const sizeSelect = document.getElementById('size-select');
+
+            const programOptions = [
+                'Paralegal Certification',
+                'Intake Specialist',
+                'Mediation Training',
+                'Arbitration Certification'
+            ];
+
+            const sizeOptions = [
+                '1-10 employees',
+                '11-50 employees',
+                '51-200 employees',
+                '201-1000 employees',
+                '1000+ employees'
+            ];
+
+            function createDropdown(button, options) {
+                button.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    
+                    const existingDropdown = document.querySelector('.custom-dropdown');
+                    if (existingDropdown) {
+                        existingDropdown.remove();
+                        return;
+                    }
+
+                    const dropdown = document.createElement('div');
+                    dropdown.className = 'custom-dropdown absolute top-full left-0 w-full bg-white border border-gray-300 rounded-lg shadow-lg z-10 mt-1';
+                    
+                    options.forEach(option => {
+                        const item = document.createElement('div');
+                        item.className = 'px-4 py-3 hover:bg-gray-50 cursor-pointer text-sm';
+                        item.textContent = option;
+                        item.addEventListener('click', function() {
+                            button.textContent = option;
+                            dropdown.remove();
+                        });
+                        dropdown.appendChild(item);
+                    });
+
+                    button.parentElement.style.position = 'relative';
+                    button.parentElement.appendChild(dropdown);
+                });
+            }
+
+            createDropdown(programSelect, programOptions);
+            createDropdown(sizeSelect, sizeOptions);
+
+            document.addEventListener('click', function(e) {
+                if (!e.target.closest('.custom-dropdown') && !e.target.closest('#program-select') && !e.target.closest('#size-select')) {
+                    const dropdown = document.querySelector('.custom-dropdown');
+                    if (dropdown) {
+                        dropdown.remove();
+                    }
+                }
+            });
+        });
+    </script>
+<script>
+    !function (t, e) { var o, n, p, r; e.__SV || (window.posthog = e, e._i = [], e.init = function (i, s, a) { function g(t, e) { var o = e.split("."); 2 == o.length && (t = t[o[0]], e = o[1]), t[e] = function () { t.push([e].concat(Array.prototype.slice.call(arguments, 0))) } } (p = t.createElement("script")).type = "text/javascript", p.crossOrigin = "anonymous", p.async = !0, p.src = s.api_host.replace(".i.posthog.com", "-assets.i.posthog.com") + "/static/array.js", (r = t.getElementsByTagName("script")[0]).parentNode.insertBefore(p, r); var u = e; for (void 0 !== a ? u = e[a] = [] : a = "posthog", u.people = u.people || [], u.toString = function (t) { var e = "posthog"; return "posthog" !== a && (e += "." + a), t || (e += " (stub)"), e }, u.people.toString = function () { return u.toString(1) + ".people (stub)" }, o = "init capture register register_once register_for_session unregister unregister_for_session getFeatureFlag getFeatureFlagPayload isFeatureEnabled reloadFeatureFlags updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures on onFeatureFlags onSessionId getSurveys getActiveMatchingSurveys renderSurvey canRenderSurvey getNextSurveyStep identify setPersonProperties group resetGroups setPersonPropertiesForFlags resetPersonPropertiesForFlags setGroupPropertiesForFlags resetGroupPropertiesForFlags reset get_distinct_id getGroups get_session_id get_session_replay_url alias set_config startSessionRecording stopSessionRecording sessionRecordingStarted captureException loadToolbar get_property getSessionProperty createPersonProfile opt_in_capturing opt_out_capturing has_opted_in_capturing has_opted_out_capturing clear_opt_in_out_capturing debug".split(" "), n = 0; n < o.length; n++)g(u, o[n]); e._i.push([i, s, a]) }, e.__SV = 1) }(document, window.posthog || []);
+    posthog.init('phc_t9tkQZJiyi2ps9zUYm8TDsL6qXo4YmZx0Ot5rBlAlEd', {
+        api_host: 'https://us.i.posthog.com',
+        autocapture: false,
+        capture_pageview: false,
+        capture_pageleave: false,
+        capture_performance: {
+            web_vitals: false,
+        },
+        rageclick: false,
+    })
+    window.shareKey = '92bCUjTGLhPIH_f3OEGcwA';
+    window.host = 'readdy.ai';
+</script>
+</body>
+</html>
